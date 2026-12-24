@@ -1,0 +1,20 @@
+{
+  "name": "A4Shape",
+  "package": "A4Shape",
+  "version": "1.0.0",
+  "title": "مكتبة A4Shape للغة APL",
+  "description": "مكتبة A4Shape للغة APL. كلمات عربية للغة APL تلف حزمة A4Shape.",
+  "entry": "A4Shape_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "A4Shape"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "A4Shape"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-A4Shape"
+}
